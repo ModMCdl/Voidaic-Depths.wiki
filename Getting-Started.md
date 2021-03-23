@@ -9,4 +9,8 @@ The physical barrier between The Void and The Overworld is solid and impenetrabl
  
 ![staffoftransmutationrecipe](https://i.imgur.com/SYDYALs.png)
 
-The Staff of Translocation can carry you back and forth from the depths of The Void safely. Be wary though - it will not protect you from the dangers that lurk within...
+The Staff of Translocation can carry you back and forth from the depths of The Void safely. Because the depths are so dimly lit, it is recommended that travellers bring with them a Potion of Night Vision in order to better traverse The Void. Should this prove tedious, however, "**Goggles of Clairvoyance**" can be crafted, which allow the wearer to see clearly, even in the darkest of places.
+
+![gogglesrecipe](https://i.imgur.com/IQeqd4p.png)
+
+While this guide should have you set and ready to explore the deepest depths of The Void, be wary - they will do nothing to protect you from the dangers that lurk within...
