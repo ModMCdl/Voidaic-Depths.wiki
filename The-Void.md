@@ -4,8 +4,10 @@ The Void is an added dimension located beneath the bedrock barrier of The Overwo
 ## Accessing and Leaving
 To access The Void, the player must craft a Staff of Translocation. Right-clicking the staff will allow the player to enter and leave The Void freely, regardless of location. When entering The Void, the staff will spawn a 5 x 5 voidstone platform underneath the player to prevent them from falling into the abyss. When returning to The Overworld, the staff will always teleport the player to the surface. (This includes the surface of oceans and rivers as well.)
 
+Dying in The Void will return the player to their spawnpoint in The Overworld.
+
 ## Environment
-The Void is comprised of large, floating islands, not unlike The End, mainly comprised of voidrock. There are several distinct biomes in The Void: the Sparse Void, Lush Void, and Haunted Void. 
+The Void is comprised of large, floating islands, not unlike The End, mainly comprised of voidrock. There are several distinct biomes in The Void: the Sparse Void, Lush Void, and Haunted Void. Water is tinted a dark purple color. 
 
 ![thevoidbanner](https://i.imgur.com/9COfFXy.png)
 
