@@ -5,7 +5,7 @@ In your studies and exploration of this world, you have discovered that combinin
 
 ![attunedenderpearlrecipe](https://i.imgur.com/J60b7i1.png)
 
-The physical barrier between The Void and The Overworld is solid and impenetrable. However, the dimensional space between them can be weak and flimsy in areas. Dark magic from the Void is able to seep into our world. Using the magical properties of an Attuned Ender Pearl, you can craft a "**Staff of Translocation**," and use it to exploit the weaknesses of the dimensional barriers between the two worlds.
+The physical barrier between [The Void](https://github.com/ModMCdl/Voidaic-Depths/wiki/The-Void) and The Overworld is solid and impenetrable. However, the dimensional space between them can be weak and flimsy in areas. Dark magic from the Void is able to seep into our world. Using the magical properties of an Attuned Ender Pearl, you can craft a "**Staff of Translocation**," and use it to exploit the weaknesses of the dimensional barriers between the two worlds.
  
 ![staffoftransmutationrecipe](https://i.imgur.com/SYDYALs.png)
 
