@@ -9,7 +9,7 @@ The physical barrier between [The Void](https://github.com/ModMCdl/Voidaic-Depth
  
 ![staffoftransmutationrecipe](https://i.imgur.com/SYDYALs.png)
 
-The Staff of Translocation can carry you back and forth from the depths of The Void safely. Because the depths are so dimly lit, it is recommended that travellers bring with them a Potion of Night Vision in order to better traverse The Void. Should this prove tedious, however, "**Goggles of Clairvoyance**" can be crafted, which allow the wearer to see clearly, even in the darkest of places.
+The Staff of Translocation can carry you back and forth from the depths of The Void safely. Because the depths are so dimly lit, it is recommended that travellers bring with them a Potion of Night Vision in order to better traverse The Void. Should this prove tedious, however, "**Goggles of Clairvoyance**" can be crafted from leather, glass panes, a void metal ingot, and two void crystals. These goggles allow the wearer to see clearly, even in the darkest of places.
 
 ![gogglesrecipe](https://i.imgur.com/IQeqd4p.png)
 
